@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Jua&family=League+Spartan:wght@100..900&display=swap");
+
+:root {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: "League";
+
+  /*THEME 1*/
+  /*Screen background*/
+  --bg-navy-850: hsl(222, 26%, 31%);
+
+  /*Main background*/
+  --bg-navy-900: hsl(223, 31%, 20%);
+
+  /*Toggle background, Keypad background*/
+  --bg-navy-950: hsl(224, 36%, 15%);
+
+  /*Key background*/
+  --k-navy-700: hsl(225, 21%, 49%);
+  /*Key shadow*/
+  --k-navy-800: hsl(224, 28%, 35%);
+
+  /*Key background*/
+  --k-red-600: hsl(6, 63%, 50%);
+  /*Key shadow*/
+  --k-red-800: hsl(6, 70%, 34%);
+
+  --k-gray-200: hsl(0, 0%, 90%);
+  --k-gray-orange-400: hsl(28, 16%, 65%);
+
+  /*Text colors*/
+  --t-navy-750: hsl(221, 14%, 31%);
+  --t-white: hsl(0, 100%, 100%);
+
+  /*THEME 2*/
+  /*Screen background*/
+  --bg-gray-100: hsl(0, 0%, 93%);
+
+  /*Main background*/
+  --bg-gray-200: hsl(0, 0%, 90%);
+
+  /*Toggle background, Keypad background*/
+  --bg-gray-300: hsl(0, 5%, 81%);
+
+  /*Key background*/
+  --k-blue-500: hsl(185, 42%, 37%);
+  /*Key shadow*/
+  --k-blue-600: hsl(185, 58%, 25%);
+
+  /*Key background*/
+  --k-orange-700: hsl(25, 98%, 40%);
+  /*Key shadow*/
+  --k-orange-800: hsl(25, 99%, 27%);
+
+  --k-gray-200: hsl(0, 0%, 90%);
+  --k-gray-orange-450: hsl(35, 11%, 61%);
+
+  /*Text colors*/
+  --t-gray-900: hsl(60, 10%, 19%);
+  --t-white: hsl(0, 100%, 100%);
+
+  /*THEME 3*/
+  /*Screen background*/
+  --bg-purple-900: hsl(268, 71%, 12%);
+
+  /*Main background*/
+  --bg-purple-950: hsl(268, 75%, 9%);
+
+  --k-purple-400: hsl(285, 91%, 52%);
+  --k-purple-800: hsl(281, 89%, 26%);
+
+  --k-purple-850: hsl(268, 47%, 21%);
+  --k-purple-750: hsl(290, 70%, 36%);
+
+  --k-cyan-400: hsl(177, 92%, 70%);
+  --k-cyan-500: hsl(176, 100%, 44%);
+
+  --t-yellow-300: hsl(52, 100%, 62%);
+  --t-blue-950: hsl(198, 20%, 13%);
+  --t-white: hsl(0, 100%, 100%);
+}

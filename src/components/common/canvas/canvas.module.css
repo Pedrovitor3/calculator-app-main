@@ -1,0 +1,52 @@
+/*
+  --background-color: Main background color. By default, it's transparent.
+ 
+ "inherits: false" ensures these properties don’t automatically
+  take values from parent elements. This gives you more control and avoids
+  unexpected results when styling components.
+*/
+@property --background-color {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: transparent;
+}
+
+.canvas {
+  overflow-x: clip;
+  overflow-y: auto;
+  background-color: var(--background-color);
+
+  &[data-hover]:hover {
+    background-color: var(--hover-color);
+  }
+}
+
+.canvas[data-size="default"] {
+  height: 200px;
+  width: 450px;
+}
+
+.canvas[data-size="x-small"] {
+  height: 200px;
+  width: 350px;
+}
+
+.canvas[data-size="small"] {
+  height: 300px;
+  width: 550px;
+}
+
+.canvas[data-size="medium"] {
+  height: 500px;
+  width: 750px;
+}
+
+.canvas[data-size="large"] {
+  height: 800px;
+  width: 900px;
+}
+
+.canvas[data-size="x-large"] {
+  height: 1000px;
+  width: 1250px;
+}
